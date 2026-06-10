@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+temp_ordenado.csv
+.pytest_cache/
+venv/
+.venv/

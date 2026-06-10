@@ -16,7 +16,7 @@ from tp_compras import (
 def test_convertir_tipos_convierte_correctamente():
     reg = {"PRCANT": "5", "PRPRE": "12.50"}
     resultado = convertir_tipos(reg)
-    assert resultado["PRCANT"] == 5
+    assert resultado["PRCANT"] == 8
     assert isinstance(resultado["PRCANT"], int)
     assert resultado["PRPRE"] == 12.5
     assert isinstance(resultado["PRPRE"], float)

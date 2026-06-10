@@ -3,7 +3,7 @@ import csv
 CAMPOS = ["PRSUC", "PRCOD", "PRFEC", "PRPROV", "PRCANT", "PRPRE"]
 TEMP_PATH = "temp_ordenado.csv"
 
-
+Hola Mundo 
 # ---------- Funciones auxiliares ----------
 
 def convertir_tipos(reg):
@@ -13,6 +13,7 @@ def convertir_tipos(reg):
     return reg
 
 
+Esta materia es computacion I
 def ordenar_burbuja(lista):
     """Ordena la lista por sucursal y, dentro de cada sucursal, por producto."""
     n = len(lista)
